@@ -1,0 +1,207 @@
+Nivel 1: Bucles for y while con Cadenas, Listas y Diccionarios (1 – 25)
+
+# 2  Usa un bucle for para recorrer una lista de lenguajes e imprimir cada uno en mayúsculas con .upper().
+
+# 3  Usa un for con range() para imprimir los números del 1 al 20 y muestra si cada uno es par o impar.
+
+# 4 Usa un bucle while para pedir palabras hasta que el usuario escriba "salir" (sin importar mayúsculas o minúsculas, usando .lower()).
+
+# 5 Recorre una cadena con un for y cuenta cuántas vocales tiene.
+
+# 6 Usa un while con un contador para sumar los números del 1 al 50 e imprime el total acumulado.
+
+# 7 Dada una lista de nombres con espacios extra, recórrela con un for, limpia cada nombre con .strip() y guárdalo en una nueva lista con .append().
+
+Recorre un diccionario de productos y precios usando .items() e imprime cada línea formateada.
+
+Usa un while para pedir un número mayor que 0; si el usuario ingresa algo que no sea dígito (.isdigit()), vuelve a pedirlo.
+
+Dada una frase, sepárala en palabras con .split() y usa un for para imprimir cada palabra junto con su cantidad de caracteres.
+
+Crea una lista vacía y usa un while para agregar tareas hasta que tenga 5 elementos (.append()).
+
+Recorre una lista de números con un for y crea una lista nueva solo con los números mayores a 10.
+
+Dado un diccionario de notas de alumnos, usa .values() en un bucle for para calcular el promedio general.
+
+Usa un for para construir una nueva cadena a partir de una palabra, omitiendo las letras repetidas.
+
+Usa un while para simular un menú simple (1. Saludar, 2. Mostrar lista, 3. Salir) que se repita hasta elegir salir.
+
+Dada una lista de correos, usa un for y .endswith(".com") para contar cuántos terminan en .com.
+
+Recorre las claves de un diccionario con .keys() e imprime solo las que contengan la letra "a".
+
+Usa un bucle for para invertir una lista de palabras sin usar [::-1] (apóyate en .insert(0, ...) o .pop()).
+
+Usa un while para ir eliminando el último elemento de una lista con .pop() e imprimiéndolo hasta que la lista quede vacía.
+
+Dada una oración, usa un for para contar cuántas palabras empiezan con mayúscula (.istitle() o [0].isupper()).
+
+Crea un diccionario vacío y usa un for sobre una lista de 4 frutas para guardar cada fruta como clave y su longitud como valor.
+
+Usa un while para adivinar un número secreto del 1 al 10, dándole pistas de "más alto" o "más bajo" y contando los intentos.
+
+Dada una lista con elementos duplicados, usa un for para construir otra lista sin duplicados usando in y .append().
+
+Recorre un texto carácter por carácter con for y reemplaza todos los espacios por guiones bajos (_) en una nueva cadena.
+
+Dado un diccionario de inventario (producto: cantidad), usa un for para imprimir qué productos tienen stock menor a 5.
+
+Usa un while para pedir calificaciones (entre 0 y 100) hasta que el usuario ingrese -1, y al final muestra cuántas ingresó.
+
+Nivel 2: Funciones (def) + Bucles y Colecciones (26 – 50)
+Crea una función limpiar_texto(texto) que quite espacios extremos (.strip()), pase a minúsculas (.lower()) y retorne el resultado.
+
+Crea una función contar_pares(numeros) que reciba una lista de enteros y retorne cuántos son pares.
+
+Crea una función filtrar_por_letra(palabras, letra) que reciba una lista y una letra, y retorne una nueva lista con las palabras que empiezan por esa letra.
+
+Crea una función resumen_alumno(nombre, notas) que calcule el promedio de una lista de notas y retorne un diccionario con nombre, promedio y estado ("Aprobado" si >= 60, sino "Reprobado").
+
+Crea una función buscar_clave(diccionario, valor_buscado) que recorra un diccionario y retorne la clave asociada a ese valor (o None si no existe).
+
+Crea una función normalizar_nombres(lista_nombres) que limpie espacios, aplique .title() a cada nombre y retorne la lista ordenada alfabéticamente con .sort().
+
+Crea una función contar_palabras(frase) que reciba un texto, lo divida con .split() y retorne un diccionario con la frecuencia de cada palabra (en minúsculas).
+
+Crea una función validar_password(clave) que retorne True si tiene al menos 8 caracteres, contiene al menos un dígito y no tiene espacios.
+
+Crea una función aplicar_descuento(precios, porcentaje) que reciba una lista de precios y retorne una nueva lista con el descuento aplicado redondeado a 2 decimales.
+
+Crea una función eliminar_negativos(numeros) que modifique o construya una lista quitando los números negativos.
+
+Crea una función unir_sin_repetir(lista1, lista2) que combine ambas listas con .extend() y retorne una lista sin elementos repetidos.
+
+Crea una función formatear_correo(nombre, apellido, dominio="correo.com") que limpie nombre y apellido y retorne un correo en minúsculas sin espacios.
+
+Crea una función mayor_y_menor(numeros) que recorra una lista con un bucle (sin usar max() ni min()) y retorne ambos valores.
+
+Crea una función actualizar_stock(inventario, producto, cantidad) que sume o reste cantidad a un producto en el diccionario usando .get() y .update().
+
+Crea una función filtrar_textos_largos(textos, minimo=5) que retorne una lista con los textos cuya longitud sea mayor o igual a minimo.
+
+Crea una función reemplazar_varios(texto, viejas, nueva) que reciba una lista de subcadenas a reemplazar y devuelva el texto actualizado.
+
+Crea una función promedio_por_categoria(items) donde cada ítem sea un diccionario {"categoria": ..., "precio": ...} y retorne un diccionario con el promedio por categoría.
+
+Crea una función pedir_entero(mensaje) que use un bucle while hasta que el usuario escriba un número entero válido y lo retorne convertido a int.
+
+Crea una función invertir_palabras_frase(frase) que separe la frase con .split(), invierta el orden de las palabras y las una de nuevo con " ".join(...).
+
+Crea una función top_n_numeros(numeros, n) que ordene una lista de mayor a menor y retorne los n primeros elementos.
+
+Crea una función limpiar_diccionario_vacios(diccionario) que elimine con .pop() las claves cuyo valor sea "" o None.
+
+Crea una función contar_en_rango(numeros, inicio, fin) que cuente cuántos números de la lista están entre inicio y fin inclusive.
+
+Crea una función resumen_texto(texto) que retorne un diccionario con total de caracteres, total de palabras y palabra más larga.
+
+Crea una función fusionar_diccionarios(d1, d2) que combine ambos sin mutar los originales y sume valores si comparten clave numérica.
+
+Crea una función filtrar_aprobados(estudiantes) que reciba una lista de diccionarios {"nombre": ..., "nota": ...} y retorne una lista con los nombres de quienes aprobaron (>= 60).
+
+Nivel 3: Funciones lambda + map(), filter(), sorted() y Combinación con def (51 – 75)
+Crea una lambda doble que reciba un número y retorne su doble; pruébala con un bucle for en una lista de 5 números.
+
+Usa map() y una lambda para convertir una lista de strings numéricos (["10", "20", "30"]) a enteros.
+
+Usa map() y una lambda para limpiar y poner en .title() una lista de nombres sucios.
+
+Usa filter() y una lambda para obtener solo los números pares de una lista.
+
+Usa filter() y una lambda para filtrar palabras de una lista que tengan más de 6 letras.
+
+Usa sorted() con una lambda para ordenar una lista de palabras según su última letra (palabra[-1]).
+
+Dada una lista de diccionarios {"producto": ..., "precio": ...}, usa sorted() y una lambda para ordenarla de menor a mayor precio.
+
+Ordena la misma lista de diccionarios del ejercicio 57 de mayor a menor precio usando lambda y reverse=True.
+
+Crea una función procesar_lista(numeros, operacion) que reciba una lista y una función (como una lambda), aplique operacion a cada elemento con un bucle y retorne la nueva lista.
+
+Usa filter() y una lambda sobre una lista de correos para quedarte solo con los que contengan "@" y terminen en ".com".
+
+Dado un diccionario precios = {"pan": 1.5, "leche": 2.2, "queso": 4.0}, usa map() y una lambda sobre .items() para crear una lista de tuplas con un 10% de aumento.
+
+Crea una función ordenar_por_campo(registros, campo, descendente=False) que use sorted() y una lambda para ordenar una lista de diccionarios por cualquier clave.
+
+Usa filter() y una lambda para eliminar cadenas vacías o de puros espacios (después de .strip()) de una lista de textos.
+
+Usa map() y una lambda para extraer solo el valor de la clave "nombre" de una lista de diccionarios de usuarios.
+
+Crea una función evaluar_condicion_lista(elementos, predicado) que reciba una lista y una función lambda de condición, y retorne cuántos elementos cumplen la condición.
+
+Dada una lista de tuplas (nombre, puntaje), usa sorted() y una lambda para ordenar primero por puntaje descendente y luego por nombre alfabético ((-x[1], x[0])).
+
+Usa map() y una lambda para formatear una lista de números como etiquetas tipo "$15.00".
+
+Usa filter() y una lambda para obtener de una lista mixta solo los elementos que sean strings no numéricos (isinstance(x, str) and not x.isdigit()).
+
+Crea una función transformar_diccionario(diccionario, func_valor) que aplique una lambda a cada valor del diccionario y retorne un nuevo diccionario.
+
+Dada una lista de frases, usa map() y una lambda para devolver la cantidad de palabras de cada frase (len(f.split())).
+
+Usa sorted() y una lambda para ordenar una lista de strings ignorando mayúsculas/minúsculas (.lower()).
+
+Combina filter() y map() con lambdas para tomar una lista de edades, filtrar las mayores o iguales a 18 y convertirlas a mensajes como "18 años (mayor)".
+
+Crea una función crear_multiplicador(factor) que retorne una función lambda que multiplique cualquier número por factor.
+
+Dada una lista de diccionarios de ventas {"item": ..., "cantidad": ..., "precio": ...}, usa map() y una lambda para calcular el subtotal de cada ítem.
+
+Usa filter() y una lambda para extraer de una lista de códigos aquellos que empiecen con "ID-" y tengan dígitos al final.
+
+Nivel 4: Retos Integradores Complejos (76 – 88)
+Analizador de Texto: Crea una función que reciba un párrafo, lo limpie, separe palabras, cuente frecuencias en un diccionario, ignore palabras cortas (menos de 3 letras) y retorne las 5 palabras más repetidas usando sorted() y lambda.
+
+Limpiador de Datos CSV en Texto: Dada una lista de líneas tipo " ana , 24 , ARGENTINA ", escribe una función que limpie cada campo, convierta la edad a int, normalice el país con .title() y retorne una lista de diccionarios válidos (descartando líneas mal formadas).
+
+Buscador y Filtro Multi-criterio: Dada una lista de productos (diccionarios con nombre, categoria, precio, stock), crea una función que filtre por categoría (si se indica), precio máximo (si se indica) y solo con stock > 0, usando filter() y lambda.
+
+Detector de Duplicados y Normalizador: Recibe una lista de etiquetas/tags con mayúsculas, tildes o espacios extra, normalízalas, cuenta cuántas veces aparece cada una en un diccionario y devuelve una lista ordenada por frecuencia descendente.
+
+Calculadora con Historial: Crea una función calculadora_sesion() que use un bucle while, reciba operaciones (+, -, *, /) y dos números, guarde cada operación en una lista de diccionarios como historial y al salir muestre todas las operaciones realizadas y el total de cálculos.
+
+Agrupador de Estudiantes por Estado: Recibe una lista de alumnos con nombre y notas (lista), calcula el promedio de cada uno con una función auxiliar, agrúpalos en un diccionario con las claves "aprobados", "recuperacion" y "reprobados", y ordena cada grupo por promedio usando lambda.
+
+Validador de Formularios por Lotes: Recibe una lista de diccionarios de registros (usuario, email, edad), valida cada campo con funciones dedicadas, separa los registros en validos y errores (guardando el motivo del error) y retorna ambos grupos.
+
+Formateador de Reporte de Gastos: Dada una lista de gastos {"fecha": ..., "concepto": ..., "monto": ...}, calcula el gasto total, el gasto promedio, el gasto mayor (con sorted() y lambda) y un desglose por concepto en un diccionario.
+
+Motor de Búsqueda en Catálogo: Crea una función que busque productos cuyo nombre contenga una palabra clave (ignorando mayúsculas y espacios), ordene los resultados por relevancia (si empieza por la palabra clave va primero usando lambda) y retorne la lista.
+
+Sincronizador de Listas de Tareas: Recibe dos listas de tareas (pendientes y completadas) y un diccionario de prioridades (tarea: 1..3); actualiza la lista de pendientes quitando las completadas y ordena las restantes por prioridad usando lambda.
+
+Analizador de Encuestas: Dada una lista de respuestas (strings), normalízalas, cuenta los votos por opción en un diccionario, calcula el porcentaje de cada opción y muestra el ranking ordenado de mayor a menor.
+
+Normalizador de Agenda de Contactos: Dada una lista de contactos con nombre, teléfono y correo, limpia formatos, detecta correos duplicados, fusiona información faltante si el correo coincide y devuelve una agenda limpia ordenada alfabéticamente.
+
+Simulador de Reglas de Descuento: Dada una lista de compras y un diccionario de reglas (categoria: descuento_porcentaje), aplica el descuento correspondiente a cada producto, calcula ahorro total y total final, y devuelve un resumen estructurado.
+
+Nivel 5: Mini Sistemas Completos (89 – 100)
+Cada uno de estos retos es un pequeño sistema donde conviene dividir el código en varias funciones (def), usar for y while, aplicar lambda donde aporte claridad y manejar listas y diccionarios como estructura principal:
+
+Mini Sistema de Gestión de Tareas (To-Do CLI): Permite agregar tareas (con prioridad y categoría), listar tareas (filtrando por estado o prioridad con lambda), marcar como completada, eliminar por nombre y buscar palabras clave.
+
+Mini Sistema de Inventario de Tienda: Permite registrar productos, sumar/restar stock, actualizar precios, listar productos con bajo stock, calcular el valor total del inventario y buscar productos por nombre.
+
+Mini Sistema de Control de Notas y Boletín: Permite registrar alumnos y sus materias/notas, calcular promedios por alumno y por materia, determinar quién tiene el mejor promedio y generar un reporte resumido.
+
+Mini Sistema de Carrito de Compras y Caja: Permite ver un catálogo de productos, agregar/quitar ítems del carrito, aplicar un cupón de descuento, calcular subtotal, impuestos y total final, y vaciar o confirmar la compra.
+
+Mini Sistema de Agenda de Contactos: Permite crear, buscar, editar, eliminar y listar contactos (nombre, teléfono, correo, etiqueta), validar formato básico de correo y ordenar contactos por nombre o etiqueta.
+
+Mini Sistema de Control de Gastos Personales: Permite registrar ingresos y gastos con categoría y descripción, calcular el balance actual, filtrar movimientos por tipo o categoría y mostrar el top de mayores gastos usando lambda.
+
+Mini Sistema de Biblioteca Pequeña: Permite registrar libros (título, autor, disponible), prestar y devolver libros actualizando su estado, buscar por título o autor y listar libros disponibles.
+
+Mini Sistema de Encuestas y Votación: Permite crear una pregunta con opciones, registrar votos de varios usuarios (evitando votos vacíos o inválidos), mostrar resultados con porcentajes y declarar al ganador.
+
+Mini Sistema de Turnos / Atención al Cliente: Simula una fila de atención donde se agregan clientes (con nombre y tipo de trámite), se atiende al siguiente (pop(0) o lógica de cola), se consulta cuántos faltan y se guarda el historial de atendidos.
+
+Mini Sistema de Conversor y Registrador de Divisas: Permite convertir montos entre monedas usando un diccionario de tasas, actualizar tasas de cambio, registrar cada conversión en un historial y consultar el total convertido por moneda.
+
+Mini Sistema de Gestor de Películas / Series: Permite agregar títulos (nombre, género, puntuación, visto), marcar como visto, filtrar por género o no vistos, y ordenar recomendaciones por puntuación usando lambda.
+
+Proyecto Integrador Final — Gestor de Proyectos y Actividades: Une todo lo aprendido: permite crear proyectos, agregar actividades con responsable y estado (pendiente, en progreso, hecho), calcular el porcentaje de avance de cada proyecto, filtrar actividades urgentes y generar un resumen general del sistema.

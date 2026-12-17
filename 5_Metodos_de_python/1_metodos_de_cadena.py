@@ -27,7 +27,7 @@ buscar_cadena_find = cadena_1.find("l")
 
 #con (.index ) buscamos una cadena en otra pero esta nos devuelve una excepcion
 
-buscar_cadena_index = cadena_1.index("a")
+buscar_cadena_index = cadena_1.index("a") #nos devuelve el valor de la posicion donde se encuentra la letra o el caracter
 
 #con (.isnumeric) buscamos si en la cadena hay caracteres que sean numeros
 
@@ -46,7 +46,7 @@ coincidencia = cadena_1.count("a")#la "a" aparece dos veces en la cadena
 
 contar = len(cadena_1)#la cdena 1 tiene 15 caracteres contando los espacios
 
-#con el metodo .starswith podemos ver si una cadena empiza con cierto valor 
+#con el metodo .starswith podemos ver si una cadena empiza con cierto valor
 
 empiza_con = cadena_2.startswith("b")#si es cierto devuelve True
 
@@ -64,9 +64,9 @@ cadena_nueva = cadena_2.replace("bienvenido","reemplazo xd")
 # en este caso cuando encuentre una , forma un nuevo dato
 cadena_split = cadena_5.split(",")
 
-# strip(): Este método elimina los espacios en blanco de más tanto al principio como al final de una cadena de texto.
+# strip(): Este método elimina los espacios en blanco de más tanto al principio como al final de una cadena de texto o un caracter especial que querramos eliminar
 
 
 
-print(cadena_split)
+print(buscar_cadena_index)
   

@@ -1,0 +1,23 @@
+Tuplas
+
+Crea una tupla con 4 datos de una persona (nombre, ciudad, profesión, año) y desempaquétala en 4 variables distintas.
+
+Dada una tupla con números repetidos, usa .count() y .index() para consultar cuántas veces aparece un valor y en qué posición está su primera aparición.
+
+Escribe una función que reciba una tupla de coordenadas (x, y) y retorne otra tupla desplazada (por ejemplo, sumando dx y dy).
+
+Sets (Conjuntos)
+
+Dada una lista con elementos duplicados, conviértela a set para eliminar repetidos y vuelve a convertirla a list.
+
+Dados dos sets de herramientas o lenguajes, usa .union() (o |), .intersection() (o &) y .difference() (o -) para ver cuáles tienen en común, cuáles son exclusivos del primero y cuáles hay en total.
+
+Crea un set vacío con set(), usa .add() y .remove() (o .discard()) dentro de un bucle y comprueba la pertenencia con in.
+
+Listas + Diccionarios + Tuplas + Sets
+
+Dada una lista de diccionarios de ventas {"vendedor": ..., "zona": ..., "monto": ...}, usa un set para obtener las zonas únicas sin repetir.
+
+Crea una función que reciba una lista de tuplas (alumno, materia) y construya un diccionario donde cada clave sea una materia y su valor sea un set con los alumnos inscritos.
+
+Usa sorted() y una lambda sobre una lista de tuplas o diccionarios combinada con un set de etiquetas permitidas para filtrar y ordenar resultados.

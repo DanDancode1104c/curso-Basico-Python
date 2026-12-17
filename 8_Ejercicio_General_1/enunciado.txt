@@ -1,0 +1,19 @@
+Enuncuiado: 
+
+El timing para ver los conceptos vistos en un cuerso de python son de 2.5 horas minimo, 7 horas como maximo y 4 horas en promedio, Dalto lo logró en 1.5 horas.
+
+a )diferencia porcentual entre el curso actual y :
+
+- el mas rapido de los otros cursos y el de Dalto
+- el mas lento de los otros cursos  y el de Dalto
+- el promedio de los cursos y el de Dalto 
+
+b)  teniendo en cuenta que la cantidad de material de relleno en otro curso es de 5 horas y con edicion lo bajan a 4 horas, ademas el curso actual tenia 3.5 horas de relleno
+y se bajo a 1.5 h. que porcentaje de material inservible se reduce del crudo en ambos casos.
+
+- promedio de los cursos 
+- el curso actual
+
+c) Ver 10 horas del curso de Dalto, a cuantas horas equivale en otros cursos y viceversa.
+
+
