@@ -4,6 +4,8 @@ cadena_3 = "hola"
 cadena_4 = "12345"
 cadena_5 = "cada,dia,es,mas,bonito,xd"
 
+lista_prueba = ['D', 'a', 'n', 'i', 'e', 'l']
+
 #Los metodos funcionan con la siguiente estructura
 # dato.metodo(argumento)
 
@@ -58,7 +60,7 @@ termina_con = cadena_2.endswith("A")#devuelve True si es verdadera
 #la cadena es reemplazada por otra que se le asigne
 
 # la estructura es: variable = variable_1.replace("caracter_buscado","caracter_reemplazo")
-cadena_nueva = cadena_2.replace("bienvenido","reemplazo xd")
+cadena_nueva = cadena_2.replace("bienvenido","reemplazo")
 
 #con el metodo .split convertimos la cadena en una lista segun el parametro que le pasemos
 # en este caso cuando encuentre una , forma un nuevo dato
@@ -66,7 +68,13 @@ cadena_split = cadena_5.split(",")
 
 # strip(): Este método elimina los espacios en blanco de más tanto al principio como al final de una cadena de texto o un caracter especial que querramos eliminar
 
+#con el metodo .join() podemos pasar una lista a una cadena de caracteres, se pueden usar listas, tuplas, conjuntos(sets) y diccionarios siempre y cuando sean solo caracteres no numericos operables
+cadena_6 = "".join(lista_prueba)
+print(cadena_6)
 
 
+
+# Puedes cambiar de cadena segun cada metodo aplicado
 print(buscar_cadena_index)
+print(cadena_split)
   
